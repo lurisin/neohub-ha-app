@@ -23,8 +23,9 @@ Every commit on the `toronto` branch is specific to this fork:
 | `README, DOCS: NeoHub fork a40f98e features and the FAP warning` | Describes the fork pin and the fork's experimental FAP command. |
 | `Build NeoHub fork commit c1102f9, version 0.5.0` | Fork pin and fork version: the NeoHub fork commit with the entry delay as `pending`, the delay details, `arming` until the panel names the mode, and the arm and disarm events with the user (NeoHub fork drafts J and K, not submitted), which upstream NeoHub does not have. |
 | `README, DOCS: NeoHub fork c1102f9 features` | Describes the fork pin. |
-| `Build NeoHub fork commit 24e2f03: triggered while the siren sounds` | Fork pin, still version 0.5.0 (not released at c1102f9): the NeoHub fork commit that also reports the status `triggered` while the siren of an armed partition sounds (part of NeoHub fork draft J, not submitted), with the changelog text for it. |
+| `Build NeoHub fork commit 24e2f03: triggered while the siren sounds` | Fork pin: the NeoHub fork commit that also reports the status `triggered` while the siren of an armed partition sounds (part of NeoHub fork draft J, not submitted), with the changelog text for it. |
 | `README, DOCS: NeoHub fork 24e2f03 and the triggered status` | Describes the fork pin. |
+| `Version 0.5.1 for the NeoHub fork pin 24e2f03` | Fork version: 0.5.0 was already on the branch with the pin c1102f9, and Home Assistant offers an update only when the version changes, so the new pin gets a version of its own, with its own changelog entry. |
 
 ## Generic ideas that could be offered later
 
