@@ -9,7 +9,7 @@
 - No change in the integration is needed: every version maps `triggered`. The DSC Neo integration fork v1.5.0 is still the matching version
 - Not included: the zone that caused an alarm. The zone alarm message (0x0840) and message 0x0813 are not decoded, so `triggered` follows the siren alone: if the panel sounds the siren of an armed partition for something that is not an alarm, that shows as `triggered` too
 - Not yet run on a real panel. For `triggered` only one alarm was captured, the expiry of an entry delay, and it was replayed; what the panel reports when the siren stops by itself, and its alarm flag after that, were not seen
-- Version 0.5.0 was on this branch for a few hours with NeoHub fork commit c1102f9, without this change; 0.5.1 replaces it
+- Version 0.5.0 was briefly on this branch with NeoHub fork commit c1102f9, without this change; 0.5.1 replaces it
 
 ## 0.5.0
 
