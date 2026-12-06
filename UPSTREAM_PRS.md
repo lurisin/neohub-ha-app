@@ -21,6 +21,8 @@ Every commit on the `toronto` branch is specific to this fork:
 | `Build NeoHub fork commit 90bc9d2, version 0.3.0` | Fork pin and fork version: the NeoHub fork commit with the partition trouble flag (NeoHub fork draft E, not submitted), which upstream NeoHub does not have. |
 | `Build NeoHub fork commit a40f98e, version 0.4.0` | Fork pin and fork version: the NeoHub fork commit with the session takeover fix, the rejection texts with `code_kind`, the experimental FAP command and the trouble types, keypad alarms, siren and alarm memory (NeoHub fork drafts F, G, H and I, not submitted), which upstream NeoHub does not have. |
 | `README, DOCS: NeoHub fork a40f98e features and the FAP warning` | Describes the fork pin and the fork's experimental FAP command. |
+| `Build NeoHub fork commit c1102f9, version 0.5.0` | Fork pin and fork version: the NeoHub fork commit with the entry delay as `pending`, the delay details, `arming` until the panel names the mode, and the arm and disarm events with the user (NeoHub fork drafts J and K, not submitted), which upstream NeoHub does not have. |
+| `README, DOCS: NeoHub fork c1102f9 features` | Describes the fork pin. |
 
 ## Generic ideas that could be offered later
 
