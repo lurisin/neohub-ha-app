@@ -1,6 +1,6 @@
 ---
 name: "NeoHub (fork)"
-version: "0.5.0"
+version: "0.5.1"
 slug: neohub
 description: "DSC PowerSeries Neo alarm panel management via ITv2/TLink protocol"
 url: "https://github.com/lurisin/NeoHub"
