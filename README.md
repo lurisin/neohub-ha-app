@@ -48,7 +48,7 @@ app's **Info** page while it runs) and port 8080.
 
 ## How this fork differs from the upstream app
 
-| | Upstream app 0.0.6 | This fork 0.5.0 |
+| | Upstream app 0.0.6 | This fork 0.5.1 |
 |---|---|---|
 | NeoHub code | upstream NeoHub 61a1a0e | NeoHub fork commit 24e2f03: upstream 61a1a0e + upstream pull request 45 (remove the exact disconnected WebSocket client) + `arm_home_instant` / `arm_away_instant` WebSocket messages + "Stay Instant" arm button + `command_result` replies to commands that carry a `request_id` + the partition `ready` flag in `full_state` / `partition_update` + the partition trouble flag `troubles` in `full_state` / `partition_update`, re-read from the panel every "Trouble Refresh Interval" seconds (default 60, 0 = off) + a log of undecoded panel notifications + the active trouble types `trouble_types` and the partition `siren` and `alarm_memory` flags in `full_state` / `partition_update` + `keypad_alarm` messages for the keypad Fire / Auxiliary / Panic alarms + `code_kind` and clearer rejection texts in `command_result` + a fix that keeps the session when the panel reconnects before its old connection is gone + the entry delay as the partition status `pending`, the delay details `delay_type` / `delay_seconds` / `delay_urgent` / `delay_audible` in `full_state` / `partition_update`, and the status `arming` until the panel names the armed mode + the status `triggered` while the siren of an armed partition sounds + `arm_disarm` messages with the user number and name for every arm and disarm, with the user names read from the panel at each connect + an experimental `activate_fap` command (Fire / Auxiliary / Panic), off by default, which raises a real alarm (see [FAP commands](#fap-commands-experimental)) |
 | How NeoHub gets into the app | copied out of the prebuilt image `ghcr.io/brianhumlicek/neohub:sha-61a1a0e` | built from source in the app's Dockerfile |
@@ -103,7 +103,7 @@ stages:
    and starts NeoHub).
 
 NeoHub's menu then shows the pinned commit (`GitHub 24e2f03`) and the app
-version as the build number (`Build 0.5.0`).
+version as the build number (`Build 0.5.1`).
 
 .NET 8 is end of life. `8.0.428` and `8.0.34` are the last .NET 8 image tags
 and get no more fixes; moving to a newer .NET is a change to NeoHub itself.
@@ -111,7 +111,7 @@ and get no more fixes; moving to a newer .NET is a change to NeoHub itself.
 ### Re-pinning NeoHub
 
 1. Push the new NeoHub commit to `https://github.com/lurisin/NeoHub` and keep
-   it reachable from a branch or, safest, a tag (for example `v0.5.0`): every
+   it reachable from a branch or, safest, a tag (for example `v0.5.1`): every
    install, update and rebuild fetches the pinned commit from there.
 2. Set `NEOHUB_COMMIT` in `neohub/Dockerfile` to its full 40-character SHA.
    Short SHAs, branch and tag names make the build fail.
