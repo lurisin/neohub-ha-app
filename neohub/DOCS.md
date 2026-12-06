@@ -4,7 +4,7 @@ A real-time web portal for monitoring and controlling DSC PowerSeries Neo alarm 
 via the ITv2 (TLink) protocol.
 
 This app builds NeoHub from source at a pinned commit of the NeoHub fork
-https://github.com/lurisin/NeoHub/tree/toronto (a40f98e): upstream NeoHub 61a1a0e plus
+https://github.com/lurisin/NeoHub/tree/toronto (c1102f9): upstream NeoHub 61a1a0e plus
 upstream pull request 45 (remove the exact disconnected WebSocket client), the
 `arm_home_instant` / `arm_away_instant` WebSocket messages, a "Stay Instant" arm button,
 `command_result` replies to WebSocket commands that carry a `request_id` (with `code_kind` and
@@ -13,8 +13,11 @@ the partition trouble flag `troubles` in `full_state` / `partition_update`, kept
 re-reading it from the panel (**Trouble Refresh Interval** on NeoHub's Connections page, default
 60 seconds, 0 = off), the active trouble types `trouble_types`, the partition `siren` and
 `alarm_memory` flags, `keypad_alarm` messages for the keypad Fire / Auxiliary / Panic alarms, a
-fix that keeps the session when the panel reconnects before its old connection is gone, and an
-experimental `activate_fap` command (off by default, see below). The
+fix that keeps the session when the panel reconnects before its old connection is gone, the
+entry delay as the partition status `pending` with the delay details (`delay_type`,
+`delay_seconds`, `delay_urgent`, `delay_audible`), the status `arming` until the panel names
+the armed mode, `arm_disarm` messages with the user number and name for every arm and disarm,
+and an experimental `activate_fap` command (off by default, see below). The
 [repository README](https://github.com/lurisin/neohub-ha-app/blob/toronto/README.md) explains
 how the app is built and how to pin a different NeoHub commit.
 
