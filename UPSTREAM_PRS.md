@@ -26,6 +26,8 @@ Every commit on the `toronto` branch is specific to this fork:
 | `Build NeoHub fork commit 24e2f03: triggered while the siren sounds` | Fork pin: the NeoHub fork commit that also reports the status `triggered` while the siren of an armed partition sounds (part of NeoHub fork draft J, not submitted), with the changelog text for it. |
 | `README, DOCS: NeoHub fork 24e2f03 and the triggered status` | Describes the fork pin. |
 | `Version 0.5.1 for the NeoHub fork pin 24e2f03` | Fork version: 0.5.0 was already on the branch with the pin c1102f9, and Home Assistant offers an update only when the version changes, so the new pin gets a version of its own, with its own changelog entry. |
+| `Build NeoHub fork commit 308d51b, version 0.5.2` | Fork pin and fork version: the NeoHub fork commit with the zone map and partition enable fixes (upstream NeoHub pull requests 65 and 68, carried) and the check before Panel Config changes a value, which upstream NeoHub does not have. |
+| `README, DOCS: NeoHub fork 308d51b` | Describes the fork pin. |
 
 ## Generic ideas that could be offered later
 

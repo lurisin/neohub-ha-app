@@ -15,7 +15,7 @@ FROM mcr.microsoft.com/dotnet/sdk:8.0.428 AS build
 ENV DOTNET_CLI_TELEMETRY_OPTOUT=1
 
 ARG NEOHUB_REPO=https://github.com/lurisin/NeoHub
-ARG NEOHUB_COMMIT=24e2f035149652de40b9bac23d86c13806d44d94
+ARG NEOHUB_COMMIT=308d51bd9f3a8ebf7efeddf77ad941ee41b3e059
 
 WORKDIR /src
 
